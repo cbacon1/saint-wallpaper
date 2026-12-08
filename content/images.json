@@ -6889,5 +6889,20 @@
   "fy": 0.4,
   "width": 2100,
   "height": 2736
+ },
+ "ambrose_of_milan_bishop_2": {
+  "file": "ambrose_of_milan_bishop_2-8ccd9e1c.jpg",
+  "article": "Ambrose",
+  "article_url": "https://en.wikipedia.org/wiki/Ambrose",
+  "commons_file": "Claude_Vignon_-_Saint_Ambrose_-_68.43_-_Minneapolis_Institute_of_Arts.jpg",
+  "artist": "Claude Vignon",
+  "license": "Public domain",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Claude_Vignon_-_Saint_Ambrose_-_68.43_-_Minneapolis_Institute_of_Arts.jpg",
+  "width": 4487,
+  "height": 6585,
+  "layout": "portrait",
+  "fx": 0.5,
+  "fy": 0.34,
+  "crop": "manual"
  }
 }
